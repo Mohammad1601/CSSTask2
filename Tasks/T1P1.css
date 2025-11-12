@@ -1,0 +1,67 @@
+* {
+    margin:0;
+    padding :0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    background-color: #A47E4C;
+    line-height: 1.6;
+    text-align: left;
+
+}
+.banner {
+    
+ text-align: center;
+ background-color: #8B441F;
+padding: 60px 50px; 
+
+}
+.banner h1 {
+  font-size: 48px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #000;
+}
+.main-nav {
+  background-color: rgba(0,0,0,0.03); 
+  padding: 18px 0;
+  text-align: center;
+  
+}
+.main-nav {
+  background-color: rgba(0,0,0,0.03); 
+  padding: 18px 0;
+  text-align: center;
+}
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #35661a; 
+  font-size: 18px;
+}
+.main-nav ul {
+    display: inline-flex;
+   list-style: none;
+   gap: 15px;
+}
+.content {
+  max-width: 800px;
+  margin: 0;
+ 
+  text-align: left; /* محاذاة للنصوص */
+}
+
+.content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  text-align: left;
+}

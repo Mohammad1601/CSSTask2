@@ -1,0 +1,31 @@
+body {
+    padding:0;
+    margin :0;
+    height:100vw ;
+    display: flex;
+}
+.leftpart {
+     padding: 0;
+      margin: 0;
+    background-color:   #FEA500 ;
+    width:50%;
+    align-content: center;
+    color:white;
+   text-align: center;
+
+}
+.rightpart{
+    padding: 0;
+      margin: 0;
+    background-color:  #0000FE;
+    width:50%;
+    align-content: center;
+   text-align: center;
+}
+ 
+p {
+    font-size: xx-large;
+    font-weight: bolder;
+    color:white;
+    
+}
